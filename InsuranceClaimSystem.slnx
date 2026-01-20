@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/SQLQuerries/" />
+  <Project Path="BusinessLayer/BusinessLayer.csproj" />
+  <Project Path="DatabaseLayer/DatabaseLayer.csproj" />
+  <Project Path="ModelLayer/ModelLayer.csproj" />
+  <Project Path="PresentationLayer.InsuranceClaimSystem/PresentationLayer.InsuranceClaimSystem.csproj" />
+</Solution>

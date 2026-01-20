@@ -1,0 +1,292 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Windows\\Documents\\DotNet-Training\\Reviews\\WK8\\Insurance\\InsuranceClaimSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{141CA53A-A28B-4FD7-914A-37F4C4978ED3}|PresentationLayer.InsuranceClaimSystem\\PresentationLayer.InsuranceClaimSystem.csproj|c:\\users\\windows\\documents\\dotnet-training\\reviews\\wk8\\insurance\\insuranceclaimsystem\\presentationlayer.insuranceclaimsystem\\controllers\\insuranceclaimcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{141CA53A-A28B-4FD7-914A-37F4C4978ED3}|PresentationLayer.InsuranceClaimSystem\\PresentationLayer.InsuranceClaimSystem.csproj|solutionrelative:presentationlayer.insuranceclaimsystem\\controllers\\insuranceclaimcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{141CA53A-A28B-4FD7-914A-37F4C4978ED3}|PresentationLayer.InsuranceClaimSystem\\PresentationLayer.InsuranceClaimSystem.csproj|c:\\users\\windows\\documents\\dotnet-training\\reviews\\wk8\\insurance\\insuranceclaimsystem\\presentationlayer.insuranceclaimsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{141CA53A-A28B-4FD7-914A-37F4C4978ED3}|PresentationLayer.InsuranceClaimSystem\\PresentationLayer.InsuranceClaimSystem.csproj|solutionrelative:presentationlayer.insuranceclaimsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{141CA53A-A28B-4FD7-914A-37F4C4978ED3}|PresentationLayer.InsuranceClaimSystem\\PresentationLayer.InsuranceClaimSystem.csproj|c:\\users\\windows\\documents\\dotnet-training\\reviews\\wk8\\insurance\\insuranceclaimsystem\\presentationlayer.insuranceclaimsystem\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{141CA53A-A28B-4FD7-914A-37F4C4978ED3}|PresentationLayer.InsuranceClaimSystem\\PresentationLayer.InsuranceClaimSystem.csproj|solutionrelative:presentationlayer.insuranceclaimsystem\\controllers\\weatherforecastcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8C4389B-B222-4FDE-B2DC-C5E1C04A712F}|DatabaseLayer\\DatabaseLayer.csproj|c:\\users\\windows\\documents\\dotnet-training\\reviews\\wk8\\insurance\\insuranceclaimsystem\\databaselayer\\insuranceclaimdbcontext\\insurancedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8C4389B-B222-4FDE-B2DC-C5E1C04A712F}|DatabaseLayer\\DatabaseLayer.csproj|solutionrelative:databaselayer\\insuranceclaimdbcontext\\insurancedbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{532347B8-E13F-4F98-9467-7E07358177BA}|ModelLayer\\ModelLayer.csproj|c:\\users\\windows\\documents\\dotnet-training\\reviews\\wk8\\insurance\\insuranceclaimsystem\\modellayer\\dtos\\policysummarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{532347B8-E13F-4F98-9467-7E07358177BA}|ModelLayer\\ModelLayer.csproj|solutionrelative:modellayer\\dtos\\policysummarydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F33E3E86-A6FD-4630-A943-5F3762E8599F}|BusinessLayer\\BusinessLayer.csproj|c:\\users\\windows\\documents\\dotnet-training\\reviews\\wk8\\insurance\\insuranceclaimsystem\\businesslayer\\services\\claimservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F33E3E86-A6FD-4630-A943-5F3762E8599F}|BusinessLayer\\BusinessLayer.csproj|solutionrelative:businesslayer\\services\\claimservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8C4389B-B222-4FDE-B2DC-C5E1C04A712F}|DatabaseLayer\\DatabaseLayer.csproj|c:\\users\\windows\\documents\\dotnet-training\\reviews\\wk8\\insurance\\insuranceclaimsystem\\databaselayer\\repositories\\implementations\\claimrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8C4389B-B222-4FDE-B2DC-C5E1C04A712F}|DatabaseLayer\\DatabaseLayer.csproj|solutionrelative:databaselayer\\repositories\\implementations\\claimrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F33E3E86-A6FD-4630-A943-5F3762E8599F}|BusinessLayer\\BusinessLayer.csproj|c:\\users\\windows\\documents\\dotnet-training\\reviews\\wk8\\insurance\\insuranceclaimsystem\\businesslayer\\interfaces\\iclaimservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F33E3E86-A6FD-4630-A943-5F3762E8599F}|BusinessLayer\\BusinessLayer.csproj|solutionrelative:businesslayer\\interfaces\\iclaimservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8C4389B-B222-4FDE-B2DC-C5E1C04A712F}|DatabaseLayer\\DatabaseLayer.csproj|c:\\users\\windows\\documents\\dotnet-training\\reviews\\wk8\\insurance\\insuranceclaimsystem\\databaselayer\\repositories\\interfaces\\iclaimrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8C4389B-B222-4FDE-B2DC-C5E1C04A712F}|DatabaseLayer\\DatabaseLayer.csproj|solutionrelative:databaselayer\\repositories\\interfaces\\iclaimrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{532347B8-E13F-4F98-9467-7E07358177BA}|ModelLayer\\ModelLayer.csproj|c:\\users\\windows\\documents\\dotnet-training\\reviews\\wk8\\insurance\\insuranceclaimsystem\\modellayer\\modellayer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{532347B8-E13F-4F98-9467-7E07358177BA}|ModelLayer\\ModelLayer.csproj|solutionrelative:modellayer\\modellayer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8C4389B-B222-4FDE-B2DC-C5E1C04A712F}|DatabaseLayer\\DatabaseLayer.csproj|c:\\users\\windows\\documents\\dotnet-training\\reviews\\wk8\\insurance\\insuranceclaimsystem\\databaselayer\\entities\\claim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8C4389B-B222-4FDE-B2DC-C5E1C04A712F}|DatabaseLayer\\DatabaseLayer.csproj|solutionrelative:databaselayer\\entities\\claim.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{532347B8-E13F-4F98-9467-7E07358177BA}|ModelLayer\\ModelLayer.csproj|c:\\users\\windows\\documents\\dotnet-training\\reviews\\wk8\\insurance\\insuranceclaimsystem\\modellayer\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{532347B8-E13F-4F98-9467-7E07358177BA}|ModelLayer\\ModelLayer.csproj|solutionrelative:modellayer\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8C4389B-B222-4FDE-B2DC-C5E1C04A712F}|DatabaseLayer\\DatabaseLayer.csproj|c:\\users\\windows\\documents\\dotnet-training\\reviews\\wk8\\insurance\\insuranceclaimsystem\\databaselayer\\entities\\policy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8C4389B-B222-4FDE-B2DC-C5E1C04A712F}|DatabaseLayer\\DatabaseLayer.csproj|solutionrelative:databaselayer\\entities\\policy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8C4389B-B222-4FDE-B2DC-C5E1C04A712F}|DatabaseLayer\\DatabaseLayer.csproj|c:\\users\\windows\\documents\\dotnet-training\\reviews\\wk8\\insurance\\insuranceclaimsystem\\databaselayer\\databaselayer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F8C4389B-B222-4FDE-B2DC-C5E1C04A712F}|DatabaseLayer\\DatabaseLayer.csproj|solutionrelative:databaselayer\\databaselayer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F33E3E86-A6FD-4630-A943-5F3762E8599F}|BusinessLayer\\BusinessLayer.csproj|c:\\users\\windows\\documents\\dotnet-training\\reviews\\wk8\\insurance\\insuranceclaimsystem\\businesslayer\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F33E3E86-A6FD-4630-A943-5F3762E8599F}|BusinessLayer\\BusinessLayer.csproj|solutionrelative:businesslayer\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F8C4389B-B222-4FDE-B2DC-C5E1C04A712F}|DatabaseLayer\\DatabaseLayer.csproj|c:\\users\\windows\\documents\\dotnet-training\\reviews\\wk8\\insurance\\insuranceclaimsystem\\databaselayer\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F8C4389B-B222-4FDE-B2DC-C5E1C04A712F}|DatabaseLayer\\DatabaseLayer.csproj|solutionrelative:databaselayer\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InsuranceClaimController.cs",
+              "DocumentMoniker": "C:\\Users\\Windows\\Documents\\DotNet-Training\\Reviews\\WK8\\Insurance\\InsuranceClaimSystem\\PresentationLayer.InsuranceClaimSystem\\Controllers\\InsuranceClaimController.cs",
+              "RelativeDocumentMoniker": "PresentationLayer.InsuranceClaimSystem\\Controllers\\InsuranceClaimController.cs",
+              "ToolTip": "C:\\Users\\Windows\\Documents\\DotNet-Training\\Reviews\\WK8\\Insurance\\InsuranceClaimSystem\\PresentationLayer.InsuranceClaimSystem\\Controllers\\InsuranceClaimController.cs",
+              "RelativeToolTip": "PresentationLayer.InsuranceClaimSystem\\Controllers\\InsuranceClaimController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAmwAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T10:40:14.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "WeatherForecastController.cs",
+              "DocumentMoniker": "C:\\Users\\Windows\\Documents\\DotNet-Training\\Reviews\\WK8\\Insurance\\InsuranceClaimSystem\\PresentationLayer.InsuranceClaimSystem\\Controllers\\WeatherForecastController.cs",
+              "RelativeDocumentMoniker": "PresentationLayer.InsuranceClaimSystem\\Controllers\\WeatherForecastController.cs",
+              "ToolTip": "C:\\Users\\Windows\\Documents\\DotNet-Training\\Reviews\\WK8\\Insurance\\InsuranceClaimSystem\\PresentationLayer.InsuranceClaimSystem\\Controllers\\WeatherForecastController.cs",
+              "RelativeToolTip": "PresentationLayer.InsuranceClaimSystem\\Controllers\\WeatherForecastController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T10:30:22.905Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PolicySummaryDto.cs",
+              "DocumentMoniker": "C:\\Users\\Windows\\Documents\\DotNet-Training\\Reviews\\WK8\\Insurance\\InsuranceClaimSystem\\ModelLayer\\Dtos\\PolicySummaryDto.cs",
+              "RelativeDocumentMoniker": "ModelLayer\\Dtos\\PolicySummaryDto.cs",
+              "ToolTip": "C:\\Users\\Windows\\Documents\\DotNet-Training\\Reviews\\WK8\\Insurance\\InsuranceClaimSystem\\ModelLayer\\Dtos\\PolicySummaryDto.cs",
+              "RelativeToolTip": "ModelLayer\\Dtos\\PolicySummaryDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T10:09:26.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "InsuranceDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Windows\\Documents\\DotNet-Training\\Reviews\\WK8\\Insurance\\InsuranceClaimSystem\\DatabaseLayer\\InsuranceClaimDbContext\\InsuranceDbContext.cs",
+              "RelativeDocumentMoniker": "DatabaseLayer\\InsuranceClaimDbContext\\InsuranceDbContext.cs",
+              "ToolTip": "C:\\Users\\Windows\\Documents\\DotNet-Training\\Reviews\\WK8\\Insurance\\InsuranceClaimSystem\\DatabaseLayer\\InsuranceClaimDbContext\\InsuranceDbContext.cs",
+              "RelativeToolTip": "DatabaseLayer\\InsuranceClaimDbContext\\InsuranceDbContext.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAA8AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T09:08:42.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Windows\\Documents\\DotNet-Training\\Reviews\\WK8\\Insurance\\InsuranceClaimSystem\\PresentationLayer.InsuranceClaimSystem\\Program.cs",
+              "RelativeDocumentMoniker": "PresentationLayer.InsuranceClaimSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\Windows\\Documents\\DotNet-Training\\Reviews\\WK8\\Insurance\\InsuranceClaimSystem\\PresentationLayer.InsuranceClaimSystem\\Program.cs",
+              "RelativeToolTip": "PresentationLayer.InsuranceClaimSystem\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T09:01:39.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ClaimService.cs",
+              "DocumentMoniker": "C:\\Users\\Windows\\Documents\\DotNet-Training\\Reviews\\WK8\\Insurance\\InsuranceClaimSystem\\BusinessLayer\\Services\\ClaimService.cs",
+              "RelativeDocumentMoniker": "BusinessLayer\\Services\\ClaimService.cs",
+              "ToolTip": "C:\\Users\\Windows\\Documents\\DotNet-Training\\Reviews\\WK8\\Insurance\\InsuranceClaimSystem\\BusinessLayer\\Services\\ClaimService.cs",
+              "RelativeToolTip": "BusinessLayer\\Services\\ClaimService.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA1wBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T10:17:31.38Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ClaimRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Windows\\Documents\\DotNet-Training\\Reviews\\WK8\\Insurance\\InsuranceClaimSystem\\DatabaseLayer\\Repositories\\Implementations\\ClaimRepository.cs",
+              "RelativeDocumentMoniker": "DatabaseLayer\\Repositories\\Implementations\\ClaimRepository.cs",
+              "ToolTip": "C:\\Users\\Windows\\Documents\\DotNet-Training\\Reviews\\WK8\\Insurance\\InsuranceClaimSystem\\DatabaseLayer\\Repositories\\Implementations\\ClaimRepository.cs",
+              "RelativeToolTip": "DatabaseLayer\\Repositories\\Implementations\\ClaimRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T09:27:52.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IClaimService.cs",
+              "DocumentMoniker": "C:\\Users\\Windows\\Documents\\DotNet-Training\\Reviews\\WK8\\Insurance\\InsuranceClaimSystem\\BusinessLayer\\Interfaces\\IClaimService.cs",
+              "RelativeDocumentMoniker": "BusinessLayer\\Interfaces\\IClaimService.cs",
+              "ToolTip": "C:\\Users\\Windows\\Documents\\DotNet-Training\\Reviews\\WK8\\Insurance\\InsuranceClaimSystem\\BusinessLayer\\Interfaces\\IClaimService.cs",
+              "RelativeToolTip": "BusinessLayer\\Interfaces\\IClaimService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAwAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T10:12:11.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IClaimRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Windows\\Documents\\DotNet-Training\\Reviews\\WK8\\Insurance\\InsuranceClaimSystem\\DatabaseLayer\\Repositories\\Interfaces\\IClaimRepository.cs",
+              "RelativeDocumentMoniker": "DatabaseLayer\\Repositories\\Interfaces\\IClaimRepository.cs",
+              "ToolTip": "C:\\Users\\Windows\\Documents\\DotNet-Training\\Reviews\\WK8\\Insurance\\InsuranceClaimSystem\\DatabaseLayer\\Repositories\\Interfaces\\IClaimRepository.cs",
+              "RelativeToolTip": "DatabaseLayer\\Repositories\\Interfaces\\IClaimRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T09:17:55.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ModelLayer",
+              "DocumentMoniker": "C:\\Users\\Windows\\Documents\\DotNet-Training\\Reviews\\WK8\\Insurance\\InsuranceClaimSystem\\ModelLayer\\ModelLayer.csproj",
+              "RelativeDocumentMoniker": "ModelLayer\\ModelLayer.csproj",
+              "ToolTip": "C:\\Users\\Windows\\Documents\\DotNet-Training\\Reviews\\WK8\\Insurance\\InsuranceClaimSystem\\ModelLayer\\ModelLayer.csproj",
+              "RelativeToolTip": "ModelLayer\\ModelLayer.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-20T09:54:22.322Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\Windows\\Documents\\DotNet-Training\\Reviews\\WK8\\Insurance\\InsuranceClaimSystem\\ModelLayer\\Class1.cs",
+              "RelativeDocumentMoniker": "ModelLayer\\Class1.cs",
+              "ToolTip": "C:\\Users\\Windows\\Documents\\DotNet-Training\\Reviews\\WK8\\Insurance\\InsuranceClaimSystem\\ModelLayer\\Class1.cs",
+              "RelativeToolTip": "ModelLayer\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T09:54:19.327Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Policy.cs",
+              "DocumentMoniker": "C:\\Users\\Windows\\Documents\\DotNet-Training\\Reviews\\WK8\\Insurance\\InsuranceClaimSystem\\DatabaseLayer\\Entities\\Policy.cs",
+              "RelativeDocumentMoniker": "DatabaseLayer\\Entities\\Policy.cs",
+              "ToolTip": "C:\\Users\\Windows\\Documents\\DotNet-Training\\Reviews\\WK8\\Insurance\\InsuranceClaimSystem\\DatabaseLayer\\Entities\\Policy.cs",
+              "RelativeToolTip": "DatabaseLayer\\Entities\\Policy.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAADgvwkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T09:08:52.512Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Claim.cs",
+              "DocumentMoniker": "C:\\Users\\Windows\\Documents\\DotNet-Training\\Reviews\\WK8\\Insurance\\InsuranceClaimSystem\\DatabaseLayer\\Entities\\Claim.cs",
+              "RelativeDocumentMoniker": "DatabaseLayer\\Entities\\Claim.cs",
+              "ToolTip": "C:\\Users\\Windows\\Documents\\DotNet-Training\\Reviews\\WK8\\Insurance\\InsuranceClaimSystem\\DatabaseLayer\\Entities\\Claim.cs",
+              "RelativeToolTip": "DatabaseLayer\\Entities\\Claim.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAgwAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T09:12:29.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DatabaseLayer",
+              "DocumentMoniker": "C:\\Users\\Windows\\Documents\\DotNet-Training\\Reviews\\WK8\\Insurance\\InsuranceClaimSystem\\DatabaseLayer\\DatabaseLayer.csproj",
+              "RelativeDocumentMoniker": "DatabaseLayer\\DatabaseLayer.csproj",
+              "ToolTip": "C:\\Users\\Windows\\Documents\\DotNet-Training\\Reviews\\WK8\\Insurance\\InsuranceClaimSystem\\DatabaseLayer\\DatabaseLayer.csproj",
+              "RelativeToolTip": "DatabaseLayer\\DatabaseLayer.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-20T09:08:15.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\Windows\\Documents\\DotNet-Training\\Reviews\\WK8\\Insurance\\InsuranceClaimSystem\\BusinessLayer\\Class1.cs",
+              "RelativeDocumentMoniker": "BusinessLayer\\Class1.cs",
+              "ToolTip": "C:\\Users\\Windows\\Documents\\DotNet-Training\\Reviews\\WK8\\Insurance\\InsuranceClaimSystem\\BusinessLayer\\Class1.cs",
+              "RelativeToolTip": "BusinessLayer\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T08:59:58.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\Windows\\Documents\\DotNet-Training\\Reviews\\WK8\\Insurance\\InsuranceClaimSystem\\DatabaseLayer\\Class1.cs",
+              "RelativeDocumentMoniker": "DatabaseLayer\\Class1.cs",
+              "ToolTip": "C:\\Users\\Windows\\Documents\\DotNet-Training\\Reviews\\WK8\\Insurance\\InsuranceClaimSystem\\DatabaseLayer\\Class1.cs",
+              "RelativeToolTip": "DatabaseLayer\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T08:59:22.683Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

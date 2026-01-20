@@ -1,0 +1,24 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace DatabaseLayer.Entities
+{
+    public class Policy
+    {
+        public int PolicyId { get; set; }
+
+        public string PolicyNumber { get; set; }
+
+        public float CoverageAmount { get; set; }
+
+        public DateOnly StartDate { get; set; }
+
+        public DateOnly EndDate { get; set; }
+
+        public string status { get; set; } // Active, Suspended, Expired
+
+    }
+}
